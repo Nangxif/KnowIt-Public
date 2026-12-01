@@ -908,6 +908,13 @@ export const zhTW: Messages = {
   },
   changelogEntries: [
     {
+      version: "3.2.3",
+      date: "2026-12-01",
+      items: [
+        "修復插件隱私協議和用戶協議地址錯誤",
+      ],
+    },
+    {
       version: "3.2.2",
       date: "2026-10-09",
       items: [

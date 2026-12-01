@@ -923,6 +923,13 @@ export const enUS: Messages = {
   },
   changelogEntries: [
     {
+      version: "3.2.3",
+      date: "2026-12-01",
+      items: [
+        "Fixed incorrect privacy policy and user agreement links",
+      ],
+    },
+    {
       version: "3.2.2",
       date: "2026-10-09",
       items: [

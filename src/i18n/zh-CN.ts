@@ -908,6 +908,13 @@ export const zhCN: Messages = {
   },
   changelogEntries: [
     {
+      version: "3.2.3",
+      date: "2026-12-01",
+      items: [
+        "修复插件隐私协议和用户协议地址错误",
+      ],
+    },
+    {
       version: "3.2.2",
       date: "2026-10-09",
       items: [
