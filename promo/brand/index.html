@@ -1,91 +1,126 @@
 <!doctype html>
-<html lang="zh-CN" data-knowit-theme="vscode-dark">
+<html lang="zh-CN">
   <head>
-    <meta charset="UTF-8" />
-    <link rel="icon" type="image/png" href="/brand/icon-128.png" />
-    <link rel="apple-touch-icon" href="/brand/icon-128.png" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <meta name="description" content="KnowIt 是面向 Chrome 和 Edge 的网页阅读浏览器插件。支持划词翻译、页内查找、AI 总结和正文导出。页面内容默认只在本地处理，不会上传到 KnowIt 的服务器；调用模型时使用你自己的 API Key。" />
-    <title>KnowIt — Chrome 划词翻译与网页 AI 总结插件</title>
-    <script>
-      try {
-        var params = new URLSearchParams(location.search);
-        var themeParam = params.get("theme");
-        var theme = localStorage.getItem("knowItTheme");
-        if (themeParam === "light" || themeParam === "vscode-light") {
-          theme = "vscode-light";
-        } else if (themeParam === "dark" || themeParam === "vscode-dark") {
-          theme = "vscode-dark";
-        }
-        if (theme === "vscode-dark" || theme === "vscode-light") {
-          document.documentElement.dataset.knowitTheme = theme;
-          document.documentElement.style.colorScheme =
-            theme === "vscode-dark" ? "dark" : "light";
-        }
-        var path = location.pathname;
-        var localeParam = params.get("lang");
-        var locale = null;
-        if (path === "/en" || path.indexOf("/en/") === 0) {
-          locale = "en-US";
-        } else if (path === "/zh-TW" || path.indexOf("/zh-TW/") === 0) {
-          locale = "zh-TW";
-        } else if (
-          localeParam === "zh-CN" ||
-          localeParam === "zh" ||
-          localeParam === "zh-cn" ||
-          localeParam === "cn"
-        ) {
-          locale = "zh-CN";
-        } else if (
-          localeParam === "zh-TW" ||
-          localeParam === "zh-tw" ||
-          localeParam === "tw"
-        ) {
-          locale = "zh-TW";
-        } else if (
-          localeParam === "en-US" ||
-          localeParam === "en" ||
-          localeParam === "en-us"
-        ) {
-          locale = "en-US";
-        } else {
-          locale = "zh-CN";
-        }
-        if (locale === "zh-CN" || locale === "zh-TW" || locale === "en-US") {
-          document.documentElement.lang = locale === "en-US" ? "en" : locale;
-        }
-      } catch (e) {}
-    </script>
-    <script type="module" crossorigin src="/assets/index-BvzBKf-G.js"></script>
-    <link rel="stylesheet" crossorigin href="/assets/index-Bi4sTsYK.css">
-  <link rel="canonical" href="https://knowit.nangxif.com/promo/brand" />
-<link rel="alternate" hreflang="zh-CN" href="https://knowit.nangxif.com/promo/brand" />
-<link rel="alternate" hreflang="zh-TW" href="https://knowit.nangxif.com/zh-TW/promo/brand" />
-<link rel="alternate" hreflang="en" href="https://knowit.nangxif.com/en/promo/brand" />
-<link rel="alternate" hreflang="x-default" href="https://knowit.nangxif.com/promo/brand" />
-<meta name="robots" content="noindex, nofollow" />
-<meta name="author" content="KnowIt" />
-<meta name="applicable-device" content="pc,mobile" />
-<meta property="og:type" content="website" />
-<meta property="og:site_name" content="KnowIt" />
-<meta property="og:title" content="KnowIt — Chrome 划词翻译与网页 AI 总结插件" />
-<meta property="og:description" content="KnowIt 是面向 Chrome 和 Edge 的网页阅读浏览器插件。支持划词翻译、页内查找、AI 总结和正文导出。页面内容默认只在本地处理，不会上传到 KnowIt 的服务器；调用模型时使用你自己的 API Key。" />
-<meta property="og:url" content="https://knowit.nangxif.com/promo/brand" />
-<meta property="og:image" content="https://knowit.nangxif.com/promo/tile-icon.png" />
-<meta property="og:image:alt" content="KnowIt 浏览器插件" />
-<meta property="og:image:width" content="1024" />
-<meta property="og:image:height" content="808" />
-<meta property="og:locale" content="zh_CN" />
-<meta property="og:locale:alternate" content="zh_TW" />
-<meta property="og:locale:alternate" content="en_US" />
-<meta name="twitter:card" content="summary_large_image" />
-<meta name="twitter:title" content="KnowIt — Chrome 划词翻译与网页 AI 总结插件" />
-<meta name="twitter:description" content="KnowIt 是面向 Chrome 和 Edge 的网页阅读浏览器插件。支持划词翻译、页内查找、AI 总结和正文导出。页面内容默认只在本地处理，不会上传到 KnowIt 的服务器；调用模型时使用你自己的 API Key。" />
-<meta name="twitter:image" content="https://knowit.nangxif.com/promo/tile-icon.png" />
-<meta name="twitter:image:alt" content="KnowIt 浏览器插件" />
+    <meta charset="utf-8" />
+    <title>KnowIt</title>
+    <meta name="robots" content="noindex" />
+    <script>/* Keep browser matching in sync with src/i18n/preference.ts */
+(function () {
+  var PREFIXES = [
+    { prefix: "/zh-CN", locale: "zh-CN" },
+    { prefix: "/zh-TW", locale: "zh-TW" },
+    { prefix: "/en-US", locale: "en-US" },
+  ];
+
+  function matches(path, prefix) {
+    return path === prefix || path.indexOf(prefix + "/") === 0;
+  }
+
+  function find(path, list) {
+    for (var i = 0; i < list.length; i++) {
+      if (matches(path, list[i].prefix)) return list[i];
+    }
+    return null;
+  }
+
+  function looksLikeFile(path) {
+    var segment = path.split("/").pop() || "";
+    return segment.indexOf(".") !== -1;
+  }
+
+  function trimSlash(path) {
+    if (path.length > 1 && path.charAt(path.length - 1) === "/") {
+      return path.slice(0, -1);
+    }
+    return path;
+  }
+
+  function strip(path) {
+    var found = find(path, PREFIXES);
+    if (!found) return path.charAt(0) === "/" ? path : "/" + path;
+    if (path === found.prefix) return "/";
+    return path.slice(found.prefix.length) || "/";
+  }
+
+  function localize(path, locale) {
+    var bare = strip(path);
+    var prefix = "/" + locale;
+    return bare === "/" ? prefix : prefix + bare;
+  }
+
+  function parseStored(value) {
+    if (!value) return null;
+    var normalized = String(value).trim();
+    if (normalized === "zh-CN" || normalized === "zh-TW" || normalized === "en-US") {
+      return normalized;
+    }
+    normalized = normalized.toLowerCase();
+    if (normalized === "zh" || normalized === "zh-cn" || normalized === "cn") return "zh-CN";
+    if (normalized === "zh-tw" || normalized === "tw") return "zh-TW";
+    if (normalized === "en" || normalized === "en-us") return "en-US";
+    return null;
+  }
+
+  function matchBrowser(language) {
+    var value = String(language || "")
+      .trim()
+      .toLowerCase()
+      .replace(/_/g, "-");
+    if (!value) return null;
+    if (
+      value === "zh-tw" ||
+      value === "zh-hk" ||
+      value === "zh-mo" ||
+      value.indexOf("zh-hant") === 0 ||
+      (value.indexOf("zh") === 0 && value.indexOf("hant") !== -1)
+    ) {
+      return "zh-TW";
+    }
+    if (value === "zh" || value.indexOf("zh-") === 0) return "zh-CN";
+    if (value === "en" || value.indexOf("en-") === 0) return "en-US";
+    return null;
+  }
+
+  function preferred() {
+    try {
+      var stored = parseStored(localStorage.getItem("knowItLocale"));
+      if (stored) return stored;
+    } catch (e) {}
+    var list =
+      navigator.languages && navigator.languages.length
+        ? navigator.languages
+        : [navigator.language || ""];
+    for (var i = 0; i < list.length; i++) {
+      var match = matchBrowser(list[i]);
+      if (match) return match;
+    }
+    return "zh-CN";
+  }
+
+  function htmlLang(locale) {
+    return locale === "en-US" ? "en" : locale;
+  }
+
+  function go(path, locale) {
+    var nextPath = localize(path, locale);
+    if (trimSlash(nextPath) === trimSlash(path)) return;
+    location.replace(nextPath + location.search + location.hash);
+  }
+
+  try {
+    var path = location.pathname || "/";
+    if (looksLikeFile(path)) return;
+    var canonical = find(path, PREFIXES);
+    if (canonical) {
+      document.documentElement.lang = htmlLang(canonical.locale);
+      go(path, canonical.locale);
+      return;
+    }
+    var locale = preferred();
+    document.documentElement.lang = htmlLang(locale);
+    go(path, locale);
+  } catch (e) {}
+})();</script>
   </head>
-  <body>
-    <div id="root"><div class="_page_1hb8g_1 _fullBleed_1hb8g_26"><main class="_fullBleedMain_1hb8g_33"><div class="_canvas_1w568_1" data-promo-canvas=""><div class="_slide_1w568_44 _field_1w568_105 _brandSlide_1w568_387"><div class="_wash_1w568_61" aria-hidden="true"></div><div class="_glowA_1w568_62" aria-hidden="true"></div><div class="_glowB_1w568_63" aria-hidden="true"></div><div class="_glowC_1w568_64" aria-hidden="true"></div><div class="_frost_1w568_65" aria-hidden="true"></div><div class="_grid_1w568_66" aria-hidden="true"></div><div class="_copy_1w568_274"><div class="_kicker_1w568_278"><img src="/brand/logo-dark.png" alt="" class="_logo_1w568_285"/><img src="/brand/logo-light.png" alt="" class="_logo_1w568_285 _logoLight_1w568_291"/><span class="_kickerName_1w568_303">KnowIt</span></div><div class="_brandHeadline_1w568_408"><h1 class="_headline_1w568_310"><span class="_lead_1w568_333">专注帮你</span><span class="_rest_1w568_334">读懂网页</span></h1><p class="_subtitle_1w568_367">页内搜索、划词翻译、AI 总结，用哪个装哪个。
-网页内容只在你电脑上处理，不会上传。</p></div></div><div class="_artField_1w568_376"><div class="_brandPanel_1w568_428"><img src="/promo/brand-tools.png" alt=""/></div></div></div></div></main></div></div>
-  </body>
+  <body></body>
 </html>

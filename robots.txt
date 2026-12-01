@@ -1,8 +1,9 @@
 User-agent: *
 Allow: /
 Disallow: /promo
-Disallow: /en/promo
+Disallow: /zh-CN/promo
 Disallow: /zh-TW/promo
+Disallow: /en-US/promo
 Disallow: /*?theme=
 Disallow: /*?lang=
 Disallow: /*&theme=

@@ -13,21 +13,21 @@
 
 ## 简体中文
 
-- [KnowIt — Chrome 划词翻译与网页 AI 总结插件](https://knowit.nangxif.com/): Chrome 与 Edge 插件，支持划词翻译、页内文字查找、网页 AI 总结和正文导出 Markdown。页面内容默认只在本地处理，模型使用你自己的 API Key。
-- [KnowIt 常见问题 — 隐私、API Key 与安装](https://knowit.nangxif.com/faq): KnowIt 会不会上传网页、划词翻译和 AI 总结如何使用自己的 API Key、哪些工具免费，以及怎么安装到 Chrome 和 Edge。
-- [KnowIt 隐私协议 — 网页内容默认不上传](https://knowit.nangxif.com/privacy): KnowIt 默认不上传网页内容。隐私协议说明本地数据、浏览器同步，以及你自行配置的模型服务之间的边界。
-- [KnowIt 用户协议 — 浏览器插件与终身版](https://knowit.nangxif.com/terms): 使用 KnowIt Chrome / Edge 插件的条款，包括本地处理、自备 API Key 和终身版授权。
-- [KnowIt 更新日志 — 浏览器插件版本记录](https://knowit.nangxif.com/changelog): KnowIt Chrome 与 Edge 浏览器插件的版本记录和功能变化。
-- [KnowIt 创作者的话](https://knowit.nangxif.com/docs): KnowIt 作者关于 3.0 排版问题修复，以及后续把精力放在现有浏览器插件上的说明。
-- [网页页内查找 Chrome 插件 — KnowIt](https://knowit.nangxif.com/docs/text-search): 在 Chrome 和 Edge 里按 Ctrl+F 查找网页文字，支持大小写、结果跳转和高亮。KnowIt 页内查找免费，记录只留在本地。
-- [网页图片与视频下载 Chrome 插件 — KnowIt](https://knowit.nangxif.com/docs/media-downloader): 扫描当前网页中的图片和视频，预览后批量下载。KnowIt 资源下载可装在 Chrome 与 Edge，免费使用。
-- [网页去广告 Chrome 插件 — KnowIt](https://knowit.nangxif.com/docs/ad-cleaner): 隐藏当前网页的广告和推广浮层，支持打开自动清除，也可以撤销。KnowIt 去广告工具免费，适用于 Chrome 与 Edge。
-- [网页取色与元素检查 Chrome 插件 — KnowIt](https://knowit.nangxif.com/docs/element-inspector): 查看网页元素属性，并用取色器吸取页面颜色。KnowIt 元素检查免费，可安装到 Chrome 与 Edge。
-- [网页导出 Markdown Chrome 插件 — KnowIt](https://knowit.nangxif.com/docs/page-export): 把网页正文整理成可编辑的 Markdown。KnowIt 页面导出面向 Chrome 与 Edge，内容默认只在本地处理。
-- [网页 AI 总结 Chrome 插件 — KnowIt](https://knowit.nangxif.com/docs/content-summary): 用你自己的 API Key 总结整页或选中文字。KnowIt 网页 AI 总结可装在 Chrome 与 Edge，内容不上传到 KnowIt。
-- [划词翻译 Chrome 插件 — KnowIt](https://knowit.nangxif.com/docs/selection-translate): 选中文字即时翻译，也可以做整页对照翻译。KnowIt 划词翻译面向 Chrome 与 Edge，模型调用使用你自己的 API Key。
-- [划词查词与拼音 Chrome 插件 — KnowIt](https://knowit.nangxif.com/docs/word-inspector): 选中生词后显示拼音和释义。KnowIt 划词查词可装在 Chrome 与 Edge，结果默认只留在本地。
-- [网页输入框 AI 润色 Chrome 插件 — KnowIt](https://knowit.nangxif.com/docs/smart-writer): 在网页输入框里润色、纠错、续写或精简。KnowIt 智能写作面向 Chrome 与 Edge，使用你自己的 API Key。
+- [KnowIt — Chrome 划词翻译与网页 AI 总结插件](https://knowit.nangxif.com/zh-CN): Chrome 与 Edge 插件，支持划词翻译、页内文字查找、网页 AI 总结和正文导出 Markdown。页面内容默认只在本地处理，模型使用你自己的 API Key。
+- [KnowIt 常见问题 — 隐私、API Key 与安装](https://knowit.nangxif.com/zh-CN/faq): KnowIt 会不会上传网页、划词翻译和 AI 总结如何使用自己的 API Key、哪些工具免费，以及怎么安装到 Chrome 和 Edge。
+- [KnowIt 隐私协议 — 网页内容默认不上传](https://knowit.nangxif.com/zh-CN/privacy): KnowIt 默认不上传网页内容。隐私协议说明本地数据、浏览器同步，以及你自行配置的模型服务之间的边界。
+- [KnowIt 用户协议 — 浏览器插件与终身版](https://knowit.nangxif.com/zh-CN/terms): 使用 KnowIt Chrome / Edge 插件的条款，包括本地处理、自备 API Key 和终身版授权。
+- [KnowIt 更新日志 — 浏览器插件版本记录](https://knowit.nangxif.com/zh-CN/changelog): KnowIt Chrome 与 Edge 浏览器插件的版本记录和功能变化。
+- [KnowIt 创作者的话](https://knowit.nangxif.com/zh-CN/docs): KnowIt 作者关于 3.0 排版问题修复，以及后续把精力放在现有浏览器插件上的说明。
+- [网页页内查找 Chrome 插件 — KnowIt](https://knowit.nangxif.com/zh-CN/docs/text-search): 在 Chrome 和 Edge 里按 Ctrl+F 查找网页文字，支持大小写、结果跳转和高亮。KnowIt 页内查找免费，记录只留在本地。
+- [网页图片与视频下载 Chrome 插件 — KnowIt](https://knowit.nangxif.com/zh-CN/docs/media-downloader): 扫描当前网页中的图片和视频，预览后批量下载。KnowIt 资源下载可装在 Chrome 与 Edge，免费使用。
+- [网页去广告 Chrome 插件 — KnowIt](https://knowit.nangxif.com/zh-CN/docs/ad-cleaner): 隐藏当前网页的广告和推广浮层，支持打开自动清除，也可以撤销。KnowIt 去广告工具免费，适用于 Chrome 与 Edge。
+- [网页取色与元素检查 Chrome 插件 — KnowIt](https://knowit.nangxif.com/zh-CN/docs/element-inspector): 查看网页元素属性，并用取色器吸取页面颜色。KnowIt 元素检查免费，可安装到 Chrome 与 Edge。
+- [网页导出 Markdown Chrome 插件 — KnowIt](https://knowit.nangxif.com/zh-CN/docs/page-export): 把网页正文整理成可编辑的 Markdown。KnowIt 页面导出面向 Chrome 与 Edge，内容默认只在本地处理。
+- [网页 AI 总结 Chrome 插件 — KnowIt](https://knowit.nangxif.com/zh-CN/docs/content-summary): 用你自己的 API Key 总结整页或选中文字。KnowIt 网页 AI 总结可装在 Chrome 与 Edge，内容不上传到 KnowIt。
+- [划词翻译 Chrome 插件 — KnowIt](https://knowit.nangxif.com/zh-CN/docs/selection-translate): 选中文字即时翻译，也可以做整页对照翻译。KnowIt 划词翻译面向 Chrome 与 Edge，模型调用使用你自己的 API Key。
+- [划词查词与拼音 Chrome 插件 — KnowIt](https://knowit.nangxif.com/zh-CN/docs/word-inspector): 选中生词后显示拼音和释义。KnowIt 划词查词可装在 Chrome 与 Edge，结果默认只留在本地。
+- [网页输入框 AI 润色 Chrome 插件 — KnowIt](https://knowit.nangxif.com/zh-CN/docs/smart-writer): 在网页输入框里润色、纠错、续写或精简。KnowIt 智能写作面向 Chrome 与 Edge，使用你自己的 API Key。
 
 ## 繁體中文
 
@@ -49,18 +49,18 @@
 
 ## English
 
-- [KnowIt — selection translation and AI summary for Chrome](https://knowit.nangxif.com/en): Chrome and Edge extension for selection translation, in-page find, and AI page summaries. Export articles to Markdown. Page content stays local; AI uses your API key.
-- [KnowIt FAQ — privacy, API keys, and install](https://knowit.nangxif.com/en/faq): Whether KnowIt uploads pages, how selection translation and AI summaries use your API key, which tools are free, and how to install on Chrome and Edge.
-- [KnowIt privacy policy — page content stays local](https://knowit.nangxif.com/en/privacy): KnowIt does not upload page content by default. The privacy policy explains local data, browser sync, and model services you configure yourself.
-- [KnowIt terms of use — extension and lifetime license](https://knowit.nangxif.com/en/terms): Terms for the KnowIt Chrome and Edge extension, including local processing, your own API key, and the lifetime license.
-- [KnowIt changelog — browser extension releases](https://knowit.nangxif.com/en/changelog): Version history and feature changes for the KnowIt Chrome and Edge extension.
-- [A note from the KnowIt creator](https://knowit.nangxif.com/en/docs): The KnowIt creator on the 3.0 layout fix, and why later work stays on the browser extension tools that already exist.
-- [In-page find Chrome extension — KnowIt](https://knowit.nangxif.com/en/docs/text-search): Find text on a page with Ctrl+F in Chrome or Edge, including case match, result jumps, and highlights. KnowIt in-page find is free and stays on your device.
-- [Download page images and videos — KnowIt](https://knowit.nangxif.com/en/docs/media-downloader): Scan the current page for images and videos, preview them, and download in bulk. The KnowIt downloader is free on Chrome and Edge.
-- [Hide webpage ads Chrome extension — KnowIt](https://knowit.nangxif.com/en/docs/ad-cleaner): Hide ads and promo overlays on the page you are reading, with auto-clean and undo. KnowIt ad cleaning is free on Chrome and Edge.
-- [Inspect elements and pick colors — KnowIt](https://knowit.nangxif.com/en/docs/element-inspector): Inspect an element and pick any color on the page. The KnowIt inspector is free and installs on Chrome and Edge.
-- [Export a webpage to Markdown — KnowIt](https://knowit.nangxif.com/en/docs/page-export): Turn the article on a page into editable Markdown. KnowIt page export runs on Chrome and Edge, and the content stays on your device.
-- [AI webpage summary Chrome extension — KnowIt](https://knowit.nangxif.com/en/docs/content-summary): Summarize a full page or a selection with your own API key. KnowIt AI summaries run on Chrome and Edge and are not uploaded to KnowIt.
-- [Selection translation Chrome extension — KnowIt](https://knowit.nangxif.com/en/docs/selection-translate): Translate selected text instantly, or compare a full-page translation with the original. KnowIt on Chrome and Edge uses your own API key.
-- [Pinyin and word lookup extension — KnowIt](https://knowit.nangxif.com/en/docs/word-inspector): Show Pinyin and a definition for a selected word. KnowIt word lookup runs on Chrome and Edge, and results stay on your device.
-- [AI rewrite for webpage text fields — KnowIt](https://knowit.nangxif.com/en/docs/smart-writer): Polish, correct, continue, or shorten text in a webpage field. KnowIt smart writing on Chrome and Edge uses your own API key.
+- [KnowIt — selection translation and AI summary for Chrome](https://knowit.nangxif.com/en-US): Chrome and Edge extension for selection translation, in-page find, and AI page summaries. Export articles to Markdown. Page content stays local; AI uses your API key.
+- [KnowIt FAQ — privacy, API keys, and install](https://knowit.nangxif.com/en-US/faq): Whether KnowIt uploads pages, how selection translation and AI summaries use your API key, which tools are free, and how to install on Chrome and Edge.
+- [KnowIt privacy policy — page content stays local](https://knowit.nangxif.com/en-US/privacy): KnowIt does not upload page content by default. The privacy policy explains local data, browser sync, and model services you configure yourself.
+- [KnowIt terms of use — extension and lifetime license](https://knowit.nangxif.com/en-US/terms): Terms for the KnowIt Chrome and Edge extension, including local processing, your own API key, and the lifetime license.
+- [KnowIt changelog — browser extension releases](https://knowit.nangxif.com/en-US/changelog): Version history and feature changes for the KnowIt Chrome and Edge extension.
+- [A note from the KnowIt creator](https://knowit.nangxif.com/en-US/docs): The KnowIt creator on the 3.0 layout fix, and why later work stays on the browser extension tools that already exist.
+- [In-page find Chrome extension — KnowIt](https://knowit.nangxif.com/en-US/docs/text-search): Find text on a page with Ctrl+F in Chrome or Edge, including case match, result jumps, and highlights. KnowIt in-page find is free and stays on your device.
+- [Download page images and videos — KnowIt](https://knowit.nangxif.com/en-US/docs/media-downloader): Scan the current page for images and videos, preview them, and download in bulk. The KnowIt downloader is free on Chrome and Edge.
+- [Hide webpage ads Chrome extension — KnowIt](https://knowit.nangxif.com/en-US/docs/ad-cleaner): Hide ads and promo overlays on the page you are reading, with auto-clean and undo. KnowIt ad cleaning is free on Chrome and Edge.
+- [Inspect elements and pick colors — KnowIt](https://knowit.nangxif.com/en-US/docs/element-inspector): Inspect an element and pick any color on the page. The KnowIt inspector is free and installs on Chrome and Edge.
+- [Export a webpage to Markdown — KnowIt](https://knowit.nangxif.com/en-US/docs/page-export): Turn the article on a page into editable Markdown. KnowIt page export runs on Chrome and Edge, and the content stays on your device.
+- [AI webpage summary Chrome extension — KnowIt](https://knowit.nangxif.com/en-US/docs/content-summary): Summarize a full page or a selection with your own API key. KnowIt AI summaries run on Chrome and Edge and are not uploaded to KnowIt.
+- [Selection translation Chrome extension — KnowIt](https://knowit.nangxif.com/en-US/docs/selection-translate): Translate selected text instantly, or compare a full-page translation with the original. KnowIt on Chrome and Edge uses your own API key.
+- [Pinyin and word lookup extension — KnowIt](https://knowit.nangxif.com/en-US/docs/word-inspector): Show Pinyin and a definition for a selected word. KnowIt word lookup runs on Chrome and Edge, and results stay on your device.
+- [AI rewrite for webpage text fields — KnowIt](https://knowit.nangxif.com/en-US/docs/smart-writer): Polish, correct, continue, or shorten text in a webpage field. KnowIt smart writing on Chrome and Edge uses your own API key.
