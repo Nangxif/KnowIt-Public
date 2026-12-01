@@ -17,6 +17,21 @@ console.error = (...args) => {
 };
 
 const distDir = path.resolve("dist");
+const localeBootstrap = readFileSync(
+  path.resolve("src/i18n/localeBootstrap.js"),
+  "utf8",
+).trim();
+const negotiationHtml = `<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8" />
+    <title>KnowIt</title>
+    <meta name="robots" content="noindex" />
+    <script>${localeBootstrap}</script>
+  </head>
+  <body></body>
+</html>
+`;
 const templatePath = path.join(distDir, "index.html");
 const template = readFileSync(templatePath, "utf8");
 
@@ -168,4 +183,10 @@ ${sections.join("\n\n")}
 `;
 writeFileSync(path.join(distDir, "llms.txt"), llms);
 
-console.log(`prerendered ${manifest.pages.length} pages, ${manifest.redirects.length} redirects`);
+for (const pathname of manifest.negotiations) {
+  writePage(pathname, negotiationHtml);
+}
+
+console.log(
+  `prerendered ${manifest.pages.length} pages, ${manifest.redirects.length} redirects, ${manifest.negotiations.length} negotiations`,
+);

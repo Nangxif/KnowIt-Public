@@ -3,7 +3,13 @@ import { Navigate, Route, Routes, useLocation } from "react-router-dom";
 import DocsPage from "@/docs/DocsPage";
 import FaqPage from "@/faq/FaqPage";
 import { LocaleProvider } from "@/i18n/context";
-import { localeFromPathname, localizePath, stripLocalePrefix } from "@/i18n/routing";
+import { preferredLocale } from "@/i18n/preference";
+import {
+  isCanonicalLocalePath,
+  localeFromPathname,
+  localizePath,
+  stripLocalePrefix,
+} from "@/i18n/routing";
 import LandingPage from "@/landing/LandingPage";
 import LegalPage from "@/legal/LegalPage";
 import PromoCapturePage from "@/promo/PromoCapturePage";
@@ -12,9 +18,10 @@ import PromoTilePage from "@/promo/PromoTilePage";
 
 function LocalizedHomeRedirect() {
   const location = useLocation();
+  const locale = localeFromPathname(location.pathname) ?? preferredLocale();
   return (
     <Navigate
-      to={localizePath("/", localeFromPathname(location.pathname))}
+      to={localizePath("/", locale)}
       replace
     />
   );
@@ -22,7 +29,21 @@ function LocalizedHomeRedirect() {
 
 export default function App() {
   const location = useLocation();
-  const locale = localeFromPathname(location.pathname);
+  const detected = localeFromPathname(location.pathname);
+  if (!detected || !isCanonicalLocalePath(location.pathname)) {
+    const locale = detected ?? preferredLocale();
+    return (
+      <Navigate
+        to={{
+          pathname: localizePath(location.pathname, locale),
+          search: location.search,
+          hash: location.hash,
+        }}
+        replace
+      />
+    );
+  }
+  const locale = detected;
   const routedLocation = {
     ...location,
     pathname: stripLocalePrefix(location.pathname),

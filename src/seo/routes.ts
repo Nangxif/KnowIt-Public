@@ -44,6 +44,14 @@ export function prerenderManifest() {
     }
   }
 
+  const barePaths = [
+    ...new Set<string>([
+      ...INDEXABLE_PATHS,
+      ...NOINDEX_PATHS,
+      ...REDIRECT_PATHS.map((redirect) => redirect.from),
+    ]),
+  ];
+
   const redirects = LOCALES.flatMap((locale) =>
     REDIRECT_PATHS.map((redirect) => ({
       locale,
@@ -52,5 +60,5 @@ export function prerenderManifest() {
     })),
   );
 
-  return { pages, redirects };
+  return { pages, redirects, negotiations: barePaths };
 }

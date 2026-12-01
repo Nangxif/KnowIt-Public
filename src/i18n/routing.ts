@@ -1,33 +1,43 @@
 import type { Locale } from "./types";
 
 export const LOCALE_PREFIX: Record<Locale, string> = {
-  "zh-CN": "",
+  "zh-CN": "/zh-CN",
   "zh-TW": "/zh-TW",
-  "en-US": "/en",
+  "en-US": "/en-US",
 };
 
-const PREFIXED_LOCALES: readonly { prefix: string; locale: Locale }[] = [
+const CANONICAL_PREFIXES: readonly { prefix: string; locale: Locale }[] = [
+  { prefix: "/zh-CN", locale: "zh-CN" },
   { prefix: "/zh-TW", locale: "zh-TW" },
-  { prefix: "/en", locale: "en-US" },
+  { prefix: "/en-US", locale: "en-US" },
 ];
+
+function matchesPrefix(pathname: string, prefix: string) {
+  return pathname === prefix || pathname.startsWith(`${prefix}/`);
+}
+
+function findPrefix(
+  pathname: string,
+  prefixes: readonly { prefix: string; locale: Locale }[],
+) {
+  return prefixes.find((entry) => matchesPrefix(pathname, entry.prefix)) ?? null;
+}
+
+function trimTrailingSlash(pathname: string) {
+  if (pathname.length > 1 && pathname.endsWith("/")) return pathname.slice(0, -1);
+  return pathname;
+}
 
 export function stripLocalePrefix(pathname: string): string {
   const path = pathname || "/";
-  for (const { prefix } of PREFIXED_LOCALES) {
-    if (path === prefix) return "/";
-    if (path.startsWith(`${prefix}/`)) {
-      const rest = path.slice(prefix.length);
-      return rest || "/";
-    }
-  }
-  return path.startsWith("/") ? path : `/${path}`;
+  const match = findPrefix(path, CANONICAL_PREFIXES);
+  if (!match) return path.startsWith("/") ? path : `/${path}`;
+  if (path === match.prefix) return "/";
+  return path.slice(match.prefix.length) || "/";
 }
 
-export function localeFromPathname(pathname: string): Locale {
-  for (const { prefix, locale } of PREFIXED_LOCALES) {
-    if (pathname === prefix || pathname.startsWith(`${prefix}/`)) return locale;
-  }
-  return "zh-CN";
+export function localeFromPathname(pathname: string): Locale | null {
+  return findPrefix(pathname, CANONICAL_PREFIXES)?.locale ?? null;
 }
 
 export function localizePath(path: string, locale: Locale): string {
@@ -41,6 +51,15 @@ export function localizePath(path: string, locale: Locale): string {
   const prefix = LOCALE_PREFIX[locale];
   const localized = bare === "/" ? prefix || "/" : `${prefix}${bare}`;
   return `${localized}${query}${hash}`;
+}
+
+export function isCanonicalLocalePath(pathname: string) {
+  const canonical = findPrefix(pathname, CANONICAL_PREFIXES);
+  if (!canonical) return false;
+  return (
+    trimTrailingSlash(localizePath(pathname, canonical.locale)) ===
+    trimTrailingSlash(pathname)
+  );
 }
 
 export function isPromoPath(pathname: string) {

@@ -9,14 +9,14 @@ import { useLocation, useNavigate, useSearchParams } from "react-router-dom";
 
 import { enUS } from "./en-US";
 import { parseLangParam, langParamValue } from "./params";
+import { LOCALE_STORAGE_KEY } from "./preference";
 import { isPromoPath, localizePath } from "./routing";
 import { knownBarePath, knownHash, themeSearch } from "./safePath";
 import { zhCN } from "./zh-CN";
 import { zhTW } from "./zh-TW";
 import { LOCALE_HTML_LANG, type Locale, type Messages } from "./types";
 
-export const LOCALE_STORAGE_KEY = "knowItLocale";
-export const DEFAULT_LOCALE: Locale = "zh-CN";
+export { DEFAULT_LOCALE, LOCALE_STORAGE_KEY } from "./preference";
 
 const dictionaries: Record<Locale, Messages> = {
   "zh-CN": zhCN,
