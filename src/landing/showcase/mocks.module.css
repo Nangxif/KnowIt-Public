@@ -749,3 +749,262 @@
   color: var(--vscode-descriptionForeground);
   font-size: 10px;
 }
+
+/* ---- 书签整理 ---- */
+
+.bookmarkScene {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  height: 100%;
+  padding: 12px 14px 14px;
+  overflow: hidden;
+}
+
+.bookmarkHead {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  color: var(--vscode-editor-foreground);
+}
+
+.bookmarkBrand {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  min-width: 0;
+  font-size: 13px;
+}
+
+.bookmarkMark {
+  flex: none;
+  width: 16px;
+  height: 16px;
+  background: #3d8b7a;
+  border-radius: 4px;
+  clip-path: polygon(8% 0, 92% 0, 92% 100%, 50% 78%, 8% 100%);
+}
+
+.bookmarkTools {
+  display: inline-flex;
+  flex: none;
+  align-items: center;
+  gap: 4px;
+  height: 26px;
+  padding: 0 10px;
+  color: var(--vscode-descriptionForeground);
+  font-size: 11px;
+  background: color-mix(in srgb, var(--vscode-sideBar-background) 88%, transparent);
+  border: 1px solid color-mix(in srgb, #ffffff 8%, var(--vscode-widget-border));
+  border-radius: var(--knowit-radius-full);
+}
+
+.bookmarkSearch {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  width: min(100%, 420px);
+  height: 32px;
+  padding: 0 12px;
+  color: var(--vscode-descriptionForeground);
+  font-size: 12px;
+  background: var(--vscode-input-background);
+  border: 1px solid var(--vscode-input-border);
+  border-radius: var(--knowit-radius-full);
+}
+
+.bookmarkStats {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 8px;
+}
+
+.bookmarkStat {
+  min-width: 0;
+  padding: 10px 10px 8px;
+  background: var(--vscode-sideBar-background);
+  border-radius: var(--knowit-radius-lg);
+}
+
+.bookmarkStatValue {
+  display: block;
+  color: var(--vscode-editor-foreground);
+  font-size: 18px;
+  font-weight: 720;
+  letter-spacing: -0.04em;
+  line-height: 1;
+  font-variant-numeric: tabular-nums;
+}
+
+.bookmarkStatLabel {
+  display: block;
+  margin-top: 5px;
+  overflow: hidden;
+  color: var(--vscode-descriptionForeground);
+  font-size: 10px;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.bookmarkBoard {
+  display: grid;
+  grid-template-columns: minmax(0, 1.15fr) minmax(0, 0.85fr);
+  gap: 8px;
+  margin-top: 68px;
+  min-height: 0;
+}
+
+.bookmarkCard {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  min-width: 0;
+  padding: 10px 12px 12px;
+  background: var(--vscode-sideBar-background);
+  border-radius: var(--knowit-radius-lg);
+}
+
+.bookmarkCardTitle {
+  color: var(--vscode-editor-foreground);
+  font-size: 12px;
+  font-weight: 650;
+}
+
+.bookmarkYears {
+  display: flex;
+  align-items: flex-end;
+  gap: 3px;
+  height: 108px;
+}
+
+.bookmarkYear {
+  display: flex;
+  flex: 1;
+  flex-direction: column;
+  align-items: center;
+  justify-content: flex-end;
+  gap: 4px;
+  height: 100%;
+  min-width: 0;
+}
+
+.bookmarkYearBar {
+  width: 100%;
+  max-width: 14px;
+  background: var(--vscode-textLink-foreground);
+  border-radius: 3px 3px 0 0;
+  opacity: 0.38;
+}
+
+.bookmarkYearBarPeak {
+  opacity: 1;
+}
+
+.bookmarkYearLabel {
+  height: 12px;
+  color: var(--vscode-descriptionForeground);
+  font-size: 9px;
+  line-height: 12px;
+}
+
+.bookmarkYearLabelPeak {
+  color: var(--vscode-editor-foreground);
+  font-weight: 650;
+}
+
+.bookmarkDupGroup {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  min-width: 0;
+}
+
+.bookmarkDupUrl {
+  overflow: hidden;
+  color: var(--vscode-editor-foreground);
+  font-size: 11px;
+  line-height: 1.45;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.bookmarkDupCluster {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 22px auto;
+  align-items: stretch;
+}
+
+.bookmarkDupCopies {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  min-width: 0;
+  padding-right: 6px;
+}
+
+.bookmarkCopy {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  min-width: 0;
+}
+
+.bookmarkCopyTitle {
+  overflow: hidden;
+  color: var(--vscode-editor-foreground);
+  font-size: 11px;
+  line-height: 1.4;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.bookmarkCopyPath {
+  overflow: hidden;
+  color: var(--vscode-descriptionForeground);
+  font-size: 10px;
+  line-height: 1.4;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.bookmarkBrace {
+  display: flex;
+  flex-direction: column;
+  width: 22px;
+  height: 100%;
+  min-height: 40px;
+  color: color-mix(in srgb, var(--vscode-editor-foreground) 46%, transparent);
+}
+
+.bookmarkBraceEnd {
+  display: block;
+  flex: 0 0 10px;
+  width: 22px;
+  height: 10px;
+}
+
+.bookmarkBraceStem {
+  display: block;
+  flex: 1 1 4px;
+  width: 22px;
+  min-height: 4px;
+  margin-top: -0.6px;
+  margin-bottom: -0.6px;
+}
+
+.bookmarkBracePoint {
+  display: block;
+  flex: 0 0 16px;
+  width: 22px;
+  height: 16px;
+}
+
+.bookmarkMerge {
+  align-self: center;
+  margin-left: 2px;
+  color: var(--vscode-textLink-foreground);
+  font-size: 12px;
+  line-height: 1;
+  white-space: nowrap;
+}

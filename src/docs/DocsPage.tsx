@@ -63,8 +63,12 @@ function PhilosophyArticle({ appId, text }: { appId: AppId; text: Messages }) {
           <li>{text.toolFactPrivacy}</li>
           {app?.category === "ai" ? <li>{text.toolFactByok}</li> : null}
           <li>
-            {app?.badge === "premium" ? text.toolFactPricePremium : text.toolFactPriceFree}
+            {text.toolFactPriceOverride[appId] ??
+              (app?.badge === "premium" ? text.toolFactPricePremium : text.toolFactPriceFree)}
           </li>
+          {(text.toolFactExtras[appId] ?? []).map((line) => (
+            <li key={line}>{line}</li>
+          ))}
         </ul>
         <p>
           <Link className={styles.moreLink} to={to("/faq")}>

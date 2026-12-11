@@ -8,6 +8,7 @@ import { catalogApps } from "./apps";
 import styles from "./Showcase.module.css";
 import { CALLOUT_CONFIGS } from "./showcase/calloutPlacements";
 import AdCleanerMock from "./showcase/AdCleanerMock";
+import BookmarkOrganizerMock from "./showcase/BookmarkOrganizerMock";
 import ContentSummaryMock from "./showcase/ContentSummaryMock";
 import ElementInspectorMock from "./showcase/ElementInspectorMock";
 import MediaDownloaderMock from "./showcase/MediaDownloaderMock";
@@ -23,6 +24,7 @@ const MOCKS: Record<AppId, ReactNode> = {
   "media-downloader": <MediaDownloaderMock />,
   "ad-cleaner": <AdCleanerMock />,
   "element-inspector": <ElementInspectorMock />,
+  "bookmark-organizer": <BookmarkOrganizerMock />,
   "page-export": <PageExportMock />,
   "content-summary": <ContentSummaryMock />,
   "selection-translate": <SelectionTranslateMock />,

@@ -18,12 +18,12 @@ export const zhCN: Messages = {
     {
       question: "AI 功能要怎么用？",
       answer:
-        "内容总结、划词翻译、划词识字和智能写作需要你自己的 API Key。支持 DeepSeek、OpenAI、Gemini、Moonshot（Kimi）、阿里云百炼和 SiliconFlow 等。",
+        "内容总结、划词翻译、划词识字、智能写作，以及书签整理里的智能分组，需要你自己的 API Key。支持 DeepSeek、OpenAI、Gemini、Moonshot（Kimi）、阿里云百炼和 SiliconFlow 等。",
     },
     {
       question: "哪些功能免费，哪些要付费？",
       answer:
-        "文字搜索、资源下载器、广告清除和元素检查器免费。页面导出、内容总结、划词翻译、划词识字和智能写作属于终身版，价格为 ¥6.66。",
+        "文字搜索、资源下载器、广告清除、元素检查器和书签整理免费。书签整理里的智能分组需要激活。页面导出、内容总结、划词翻译、划词识字和智能写作属于终身版，价格为 ¥6.66。",
     },
     {
       question: "可以装在哪些浏览器上？",
@@ -64,6 +64,7 @@ export const zhCN: Messages = {
     "media-downloader": "网页图片与视频下载 Chrome 插件",
     "ad-cleaner": "网页去广告 Chrome 插件",
     "element-inspector": "网页取色与元素检查 Chrome 插件",
+    "bookmark-organizer": "收藏夹整理与失效书签清理 Chrome 插件",
     "page-export": "网页导出 Markdown Chrome 插件",
     "content-summary": "网页 AI 总结 Chrome 插件",
     "selection-translate": "划词翻译 Chrome 插件",
@@ -79,6 +80,8 @@ export const zhCN: Messages = {
       "隐藏当前网页的广告和推广浮层，支持打开自动清除，也可以撤销。KnowIt 去广告工具免费，适用于 Chrome 与 Edge。",
     "element-inspector":
       "查看网页元素属性，并用取色器吸取页面颜色。KnowIt 元素检查免费，可安装到 Chrome 与 Edge。",
+    "bookmark-organizer":
+      "检查收藏夹里打不开的链接，确认后删除失效书签，也能查看统计、合并重复、导入导出。KnowIt 书签整理免费，可安装到 Chrome 与 Edge；智能分组需要激活。",
     "page-export":
       "把网页正文整理成可编辑的 Markdown。KnowIt 页面导出面向 Chrome 与 Edge，内容默认只在本地处理。",
     "content-summary":
@@ -95,6 +98,7 @@ export const zhCN: Messages = {
     "media-downloader": "网页图片下载,网页视频下载,Chrome插件",
     "ad-cleaner": "网页去广告,Chrome去广告插件,广告清除",
     "element-inspector": "网页取色,元素检查,Chrome插件",
+    "bookmark-organizer": "收藏夹整理,失效书签,书签清理,Chrome插件",
     "page-export": "网页导出Markdown,正文导出,Chrome插件",
     "content-summary": "网页AI总结,AI总结网页,Chrome插件",
     "selection-translate": "划词翻译,Chrome划词翻译,浏览器翻译插件",
@@ -108,6 +112,14 @@ export const zhCN: Messages = {
   toolFactByok: "这个工具会调用模型，使用你自己的 API Key。KnowIt 不提供模型账号。",
   toolFactPriceFree: "免费，安装扩展后即可使用。",
   toolFactPricePremium: "终身版功能，价格 ¥6.66。",
+  toolFactPriceOverride: {
+    "bookmark-organizer": "检查链接、删除失效书签、统计、合并和导入导出免费。智能分组需要激活终身版。",
+  },
+  toolFactExtras: {
+    "bookmark-organizer": [
+      "智能分组会发送书签标题，以及去掉查询参数和哈希后的网址，使用你自己的模型。检查链接不会把书签发给 KnowIt。",
+    ],
+  },
   toolFactFaqLink: "查看全部常见问题",
   footerResourcesTitle: "资源",
   localeLabel: "简体",
@@ -234,6 +246,7 @@ export const zhCN: Messages = {
     "media-downloader": "资源下载器",
     "ad-cleaner": "广告清除",
     "element-inspector": "元素检查器",
+    "bookmark-organizer": "书签整理",
     "page-export": "页面导出",
     "content-summary": "内容总结",
     "selection-translate": "划词翻译",
@@ -249,6 +262,8 @@ export const zhCN: Messages = {
       "隐藏当前网页上的广告和推广浮层，让阅读更干净。打开即可自动清除，也可右键操作，支持撤销。",
     "element-inspector":
       "点击页面元素查看类似 Figma 的属性面板，并用取色器吸取页面任意像素色。",
+    "bookmark-organizer":
+      "检查收藏夹链接还能不能打开，删掉失效书签。里面的智能分组需要激活。",
     "page-export": "整理网页正文并导出为 Markdown，保存干净、可编辑的副本。",
     "content-summary": "用 AI 总结整篇网页或选中内容，快速提炼重点与核心结论。",
     "selection-translate":
@@ -266,6 +281,8 @@ export const zhCN: Messages = {
     "ad-cleaner": "打开网页自动隐藏广告和推广浮层，也可右键清除，随时撤销。",
     "element-inspector":
       "右键「检查页面元素」或按 Alt+Shift+C，悬停查看属性，工具条切换取色。",
+    "bookmark-organizer":
+      "打开整理页先看收藏规模、未归档和重复网址，搜索后可以直接打开书签。",
     "page-export": "右键「生成 Markdown」，在侧边栏预览并导出干净副本。",
     "content-summary": "右键整页总结或划词总结，要点在侧边栏流式呈现。",
     "selection-translate": "选中文字，点击悬浮工具栏「翻译」，译文即刻出现。",
@@ -355,17 +372,37 @@ export const zhCN: Messages = {
       modeInspect: "检查",
       modeEyedropper: "取色",
     },
+    bookmarkOrganizer: {
+      title: "书签整理",
+      tools: "工具",
+      searchPlaceholder: "搜索收藏夹…",
+      metrics: [
+        { value: "128", label: "书签" },
+        { value: "23", label: "未归档" },
+        { value: "4", label: "重复网址" },
+        { value: "2", label: "空文件夹" },
+      ],
+      yearsHeading: "收藏年份",
+      duplicatesHeading: "重复网址",
+      duplicateUrl: "docs.example.com/guide",
+      copies: [
+        { title: "文档说明", path: "书签栏" },
+        { title: "文档说明", path: "其他书签" },
+      ],
+      merge: "合并",
+    },
   },
   pricingTitle: "免费与终身版",
   pricingSubtitle: "先免费使用基础工具，需要时一次买断全部高级能力。",
   freePlan: "免费",
   freePrice: "¥ 0",
-  freeDescription: "文字搜索、资源下载器、广告清除、元素检查器。",
+  freeDescription: "文字搜索、资源下载器、广告清除、元素检查器、书签整理。",
   lifetimePlan: "终身版",
   lifetimePrice: "¥ 6.66",
   lifetimeDescription: "一次买断，解锁全部高级工具。后续高级工具可继续使用，无订阅。",
   pricingFeatures: [
     "页面导出、内容总结、划词翻译、划词识字、智能写作与润色",
+    "书签整理中的智能分组",
     "以及后续高级工具",
     "购买后在扩展首页「购买激活」填写邮箱 + 爱发电订单号",
   ],
@@ -549,6 +586,34 @@ export const zhCN: Messages = {
         {
           paragraphs: [
             "刚起步，功能还不算强大，有些地方的识别可能还不够准。但方向是清楚的——做一个设计师拿起就能用、用着顺手、而且会越来越好的小工具。",
+          ],
+        },
+      ],
+    },
+    "bookmark-organizer": {
+      sections: [
+        {
+          paragraphs: [
+            "收藏夹用久了，几乎只会变长。打不开的链接混在还能打开的书签里，不一条条点过去，就不知道哪些已经 404、哪些域名没了。想按主题收一收，又得自己建文件夹，再一条条拖进去。",
+            "书签整理先做两件具体的事：把确认打不开的找出来，以及在你点头之前，不动已经放好的书签。",
+          ],
+        },
+        {
+          title: "一、先分清打不开，和说不准",
+          paragraphs: [
+            "检查链接时，只有确认失效的才会进删除列表，比如 404、410，或者域名已经解析不了。超时、要登录、证书错误、服务器暂时出错，这些结果单独放着，默认不选中。删之前会再问一次，文件夹会留着。这次改动记在本地，可以从历史里撤回。",
+          ],
+        },
+        {
+          title: "二、分组是一份方案，不是自动改写",
+          paragraphs: [
+            "智能分组需要激活，也要用你自己的模型。开始前会说明：发送的是书签标题，以及去掉查询参数和哈希之后的网址。模型按种类写出文件夹名，你可以改名、把不想动的书签移出去，确认后才移动。已经在子文件夹里的书签，默认不会被打乱。",
+          ],
+        },
+        {
+          title: "三、平时从新标签页就能找到",
+          paragraphs: [
+            "整理页不注入网页，也没有快捷键。打开新标签页可以直接搜索并打开收藏；要看统计、合并重复、导入导出，再进「管理书签」。导入会在书签栏下新建一个文件夹，不改你现有的书签。",
           ],
         },
       ],
@@ -907,6 +972,16 @@ export const zhCN: Messages = {
     ],
   },
   changelogEntries: [
+    {
+      version: "3.3.0",
+      date: "2026-12-11",
+      items: [
+        "新增免费工具「书签整理」：检查打不开的链接，确认后删除失效书签，并查看收藏统计",
+        "新标签页可以搜索并打开收藏夹",
+        "支持合并重复网址，以及导入、导出书签",
+        "书签整理中的智能分组需要激活，确认方案后才会移动书签",
+      ],
+    },
     {
       version: "3.2.3",
       date: "2026-12-01",

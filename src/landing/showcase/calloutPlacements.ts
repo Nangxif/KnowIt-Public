@@ -7,6 +7,7 @@ export const SHOWCASE_ANCHORS = {
   writerFab: "writer-fab",
   toast: "toast",
   inspectorPanel: "inspector-panel",
+  bookmarkPanel: "bookmark-panel",
 } as const;
 
 export type CalloutSide = "top" | "right" | "bottom" | "left";
@@ -48,6 +49,13 @@ export const CALLOUT_CONFIGS: Record<AppId, CalloutConfig> = {
     align: "start",
     gap: 10,
     maxWidth: 220,
+  },
+  "bookmark-organizer": {
+    anchor: SHOWCASE_ANCHORS.bookmarkPanel,
+    side: "bottom",
+    align: "center",
+    gap: 10,
+    maxWidth: 260,
   },
   "page-export": {
     anchor: SHOWCASE_ANCHORS.sidePanel,

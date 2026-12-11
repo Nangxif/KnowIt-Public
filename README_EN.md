@@ -50,8 +50,8 @@ Browsing, reading papers, studying, or creating content often comes with familia
 
 | Plan | Includes | Price |
 | --- | --- | --- |
-| **Free** | Text Search, Media Downloader, Ad Cleaner, Element Inspector | Free |
-| **Lifetime (Paid)** | Page Export, Content Summary, Selection Translate, Selection Word Inspector, Smart Writing & Polishing, plus future premium tools | **¥ 6.66** one-time |
+| **Free** | Text Search, Media Downloader, Ad Cleaner, Element Inspector, Bookmark Organizer (smart grouping needs activation) | Free |
+| **Lifetime (Paid)** | Page Export, Content Summary, Selection Translate, Selection Word Inspector, Smart Writing & Polishing, smart grouping inside Bookmark Organizer, plus future premium tools | **¥ 6.66** one-time |
 
 After payment, open the workbench → **Pricing / Activate**, then enter your **email + Afdian order number**. Each order number bound to an email can be activated up to **2** times. Switching to another order number will uninstall related premium tools.
 
@@ -76,19 +76,20 @@ The workbench is KnowIt’s control center:
 * Activate the Lifetime plan
 * Review usage stats and full history
 
-**Text Search**, **Media Downloader**, and **Ad Cleaner** are installed by default. Add the rest as needed.
+**Text Search**, **Media Downloader**, **Ad Cleaner**, and **Bookmark Organizer** are installed by default. Add the rest as needed. Smart grouping inside Bookmark Organizer needs activation.
 
 ### New tab
 
 Every new tab lets you:
 
 * Search with your browser’s default search engine (via the Chrome Search API, respecting your browser search settings)
+* Search and open bookmarks, or open Bookmark Organizer
 * Jump into DeepSeek, Kimi, Qwen, Doubao, ChatGPT, Claude, Gemini, Yuanbao, and other AI chats
 * Browse clearer daily headlines
 
 ### History
 
-Content Summary, Selection Translate, Word Inspector, Smart Writing, and Page Export records stay local and can be reviewed in the workbench, grouped by tool, with the original input and result. The new tab page no longer shows history.
+Content Summary, Selection Translate, Word Inspector, Smart Writing, and Page Export records stay local and can be reviewed in the workbench, grouped by tool, with the original input and result. Deletes, moves, merges, and imports from Bookmark Organizer are also stored locally and can be undone. The new tab page no longer shows history.
 
 ---
 
@@ -130,11 +131,22 @@ Content Summary, Selection Translate, Word Inspector, Smart Writing, and Page Ex
   3. Hover to inspect properties, click to pin; use the bottom toolbar to switch Inspect / Eyedropper, and extract page style
   4. Press `Esc` to exit
 
+#### 5. Bookmark Organizer (installed by default)
+
+* **What it does**: Check which bookmarks still open and delete the dead ones after you confirm. It also shows collection stats, merges duplicate URLs, and imports or exports bookmarks. A new tab can search and open bookmarks directly. Smart grouping needs activation.
+* **How to use**:
+  1. It is installed with the extension. Search bookmarks from a new tab, or open the organizer from **Manage bookmarks**
+  2. Allow bookmark access the first time. Checking links also asks for permission to visit sites
+  3. Choose **Check links** in Tools. Confirmed dead links can be deleted. Timeouts, sign-in walls, and certificate errors are not selected by default
+  4. Duplicate URLs can be merged. Import and export use a browser bookmark HTML file. An import creates a new folder and leaves existing bookmarks as they are
+  5. Deletes, moves, merges, and imports are kept in local history and can be undone
+  6. **Smart grouping** needs the lifetime license and a configured model. It tells you what will be sent before it runs, and bookmarks move only after you confirm the plan
+
 ---
 
 ### Premium tools (Lifetime activation required)
 
-#### 5. Page Export
+#### 6. Page Export
 
 * **What it does**: Clean up page body content and export an editable Markdown copy.
 * **How to use**:
@@ -142,7 +154,7 @@ Content Summary, Selection Translate, Word Inspector, Smart Writing, and Page Ex
   2. Right-click on the page and choose **Generate Markdown**
   3. Review, edit, and export in the side panel; adjust options in settings
 
-#### 6. Content Summary
+#### 7. Content Summary
 
 * **What it does**: Summarize a full page or selection with AI and extract key points quickly.
 * **How to use**:
@@ -151,7 +163,7 @@ Content Summary, Selection Translate, Word Inspector, Smart Writing, and Page Ex
   3. **Selection summary**: select text → click **Summary** on the floating toolbar (enable under workbench **Toolbar Display**)
   4. Results appear in the side panel; generation can be paused and history is kept locally
 
-#### 7. Selection Translate
+#### 8. Selection Translate
 
 * **What it does**: Translate selected text instantly, or run AI full-page translation under the originals. Translations can be opened in a larger side-panel view.
 * **How to use**:
@@ -161,7 +173,7 @@ Content Summary, Selection Translate, Word Inspector, Smart Writing, and Page Ex
   4. You can also translate the clipboard with a shortcut, or paste into the translation side panel and press `⌘/Ctrl + Enter`
   5. Adjust target language and model in tool settings
 
-#### 8. Selection Word Inspector
+#### 9. Selection Word Inspector
 
 * **What it does**: Show Pinyin and detailed definitions for selected text to aid reading and learning.
 * **How to use**:
@@ -169,7 +181,7 @@ Content Summary, Selection Translate, Word Inspector, Smart Writing, and Page Ex
   2. Select text → click **Inspector** on the floating toolbar
   3. View pronunciation and definitions in the panel; manage model and history in settings
 
-#### 9. Smart Writing & Polishing
+#### 10. Smart Writing & Polishing
 
 * **What it does**: AI assistant for webpage inputs—polish, grammar fix, continue, expand, shorten, or custom prompts.
 * **How to use**:

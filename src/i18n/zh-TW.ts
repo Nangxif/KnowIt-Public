@@ -18,12 +18,12 @@ export const zhTW: Messages = {
     {
       question: "AI 功能要怎麼用？",
       answer:
-        "內容總結、劃詞翻譯、劃詞識字和智慧寫作需要你自己的 API Key。支援 DeepSeek、OpenAI、Gemini、Moonshot（Kimi）、阿里雲百煉和 SiliconFlow 等。",
+        "內容總結、劃詞翻譯、劃詞識字、智慧寫作，以及書籤整理裡的智慧分組，需要你自己的 API Key。支援 DeepSeek、OpenAI、Gemini、Moonshot（Kimi）、阿里雲百煉和 SiliconFlow 等。",
     },
     {
       question: "哪些功能免費，哪些要付費？",
       answer:
-        "文字搜尋、資源下載器、廣告清除和元素檢查器免費。頁面匯出、內容總結、劃詞翻譯、劃詞識字和智慧寫作屬於終身版，價格為 ¥6.66。",
+        "文字搜尋、資源下載器、廣告清除、元素檢查器和書籤整理免費。書籤整理裡的智慧分組需要激活。頁面匯出、內容總結、劃詞翻譯、劃詞識字和智慧寫作屬於終身版，價格為 ¥6.66。",
     },
     {
       question: "可以裝在哪些瀏覽器上？",
@@ -64,6 +64,7 @@ export const zhTW: Messages = {
     "media-downloader": "網頁圖片與影片下載 Chrome 擴充功能",
     "ad-cleaner": "網頁去廣告 Chrome 擴充功能",
     "element-inspector": "網頁取色與元素檢查 Chrome 擴充功能",
+    "bookmark-organizer": "收藏夾整理與失效書籤清理 Chrome 擴充功能",
     "page-export": "網頁匯出 Markdown Chrome 擴充功能",
     "content-summary": "網頁 AI 總結 Chrome 擴充功能",
     "selection-translate": "劃詞翻譯 Chrome 擴充功能",
@@ -79,6 +80,8 @@ export const zhTW: Messages = {
       "隱藏目前網頁的廣告和推廣浮層，支援打開自動清除，也可以復原。KnowIt 去廣告工具免費，適用於 Chrome 與 Edge。",
     "element-inspector":
       "查看網頁元素屬性，並用取色器吸取頁面顏色。KnowIt 元素檢查免費，可安裝到 Chrome 與 Edge。",
+    "bookmark-organizer":
+      "檢查收藏夾裡打不開的連結，確認後刪除失效書籤，也能查看統計、合併重複、匯入匯出。KnowIt 書籤整理免費，可安裝到 Chrome 與 Edge；智慧分組需要激活。",
     "page-export":
       "把網頁正文整理成可編輯的 Markdown。KnowIt 頁面匯出面向 Chrome 與 Edge，內容預設只在本地處理。",
     "content-summary":
@@ -95,6 +98,7 @@ export const zhTW: Messages = {
     "media-downloader": "網頁圖片下載,網頁影片下載,Chrome擴充功能",
     "ad-cleaner": "網頁去廣告,Chrome去廣告擴充功能,廣告清除",
     "element-inspector": "網頁取色,元素檢查,Chrome擴充功能",
+    "bookmark-organizer": "收藏夾整理,失效書籤,書籤清理,Chrome擴充功能",
     "page-export": "網頁匯出Markdown,正文匯出,Chrome擴充功能",
     "content-summary": "網頁AI總結,AI總結網頁,Chrome擴充功能",
     "selection-translate": "劃詞翻譯,Chrome劃詞翻譯,瀏覽器翻譯擴充功能",
@@ -108,6 +112,14 @@ export const zhTW: Messages = {
   toolFactByok: "這個工具會呼叫模型，使用你自己的 API Key。KnowIt 不提供模型帳號。",
   toolFactPriceFree: "免費，安裝擴充功能後即可使用。",
   toolFactPricePremium: "終身版功能，價格 ¥6.66。",
+  toolFactPriceOverride: {
+    "bookmark-organizer": "檢查連結、刪除失效書籤、統計、合併和匯入匯出免費。智慧分組需要激活終身版。",
+  },
+  toolFactExtras: {
+    "bookmark-organizer": [
+      "智慧分組會發送書籤標題，以及去掉查詢參數和雜湊後的網址，使用你自己的模型。檢查連結不會把書籤發給 KnowIt。",
+    ],
+  },
   toolFactFaqLink: "查看全部常見問題",
   footerResourcesTitle: "資源",
   localeLabel: "繁體",
@@ -234,6 +246,7 @@ export const zhTW: Messages = {
     "media-downloader": "資源下載器",
     "ad-cleaner": "廣告清除",
     "element-inspector": "元素檢查器",
+    "bookmark-organizer": "書籤整理",
     "page-export": "頁面導出",
     "content-summary": "內容總結",
     "selection-translate": "劃詞翻譯",
@@ -249,6 +262,8 @@ export const zhTW: Messages = {
       "隱藏當前網頁上的廣告和推廣浮層，讓閱讀更乾淨。打開即可自動清除，也可右鍵操作，支持撤銷。",
     "element-inspector":
       "點擊頁面元素查看類似 Figma 的屬性面板，並用取色器吸取頁面任意像素色。",
+    "bookmark-organizer":
+      "檢查收藏夾連結還能不能打開，刪掉失效書籤。裡面的智慧分組需要激活。",
     "page-export": "整理網頁正文並導出為 Markdown，保存乾淨、可編輯的副本。",
     "content-summary": "用 AI 總結整篇網頁或選中內容，快速提煉重點與核心結論。",
     "selection-translate":
@@ -266,6 +281,8 @@ export const zhTW: Messages = {
     "ad-cleaner": "打開網頁自動隱藏廣告和推廣浮層，也可右鍵清除，隨時撤銷。",
     "element-inspector":
       "右鍵「檢查頁面元素」或按 Alt+Shift+C，懸停查看屬性，工具條切換取色。",
+    "bookmark-organizer":
+      "打開整理頁先看收藏規模、未歸檔和重複網址，搜索後可以直接打開書籤。",
     "page-export": "右鍵「生成 Markdown」，在側邊欄預覽並導出乾淨副本。",
     "content-summary": "右鍵整頁總結或劃詞總結，要點在側邊欄流式呈現。",
     "selection-translate": "選中文字，點擊懸浮工具欄「翻譯」，譯文即刻出現。",
@@ -355,17 +372,37 @@ export const zhTW: Messages = {
       modeInspect: "檢查",
       modeEyedropper: "取色",
     },
+    bookmarkOrganizer: {
+      title: "書籤整理",
+      tools: "工具",
+      searchPlaceholder: "搜索收藏夾…",
+      metrics: [
+        { value: "128", label: "書籤" },
+        { value: "23", label: "未歸檔" },
+        { value: "4", label: "重複網址" },
+        { value: "2", label: "空資料夾" },
+      ],
+      yearsHeading: "收藏年份",
+      duplicatesHeading: "重複網址",
+      duplicateUrl: "docs.example.com/guide",
+      copies: [
+        { title: "文件說明", path: "書籤列" },
+        { title: "文件說明", path: "其他書籤" },
+      ],
+      merge: "合併",
+    },
   },
   pricingTitle: "免費與終身版",
   pricingSubtitle: "先免費使用基礎工具，需要時一次買斷全部高級能力。",
   freePlan: "免費",
   freePrice: "¥ 0",
-  freeDescription: "文字搜索、資源下載器、廣告清除、元素檢查器。",
+  freeDescription: "文字搜索、資源下載器、廣告清除、元素檢查器、書籤整理。",
   lifetimePlan: "終身版",
   lifetimePrice: "¥ 6.66",
   lifetimeDescription: "一次買斷，解鎖全部高級工具。後續高級工具可繼續使用，無訂閱。",
   pricingFeatures: [
     "頁面導出、內容總結、劃詞翻譯、劃詞識字、智能寫作與潤色",
+    "書籤整理中的智慧分組",
     "以及後續高級工具",
     "購買後在擴展首頁「購買激活」填寫郵箱 + 愛發電訂單號",
   ],
@@ -549,6 +586,34 @@ export const zhTW: Messages = {
         {
           paragraphs: [
             "剛起步，功能還不算強大，有些地方的識別可能還不夠準。但方向是清楚的——做一個設計師拿起就能用、用著順手、而且會越來越好的小工具。",
+          ],
+        },
+      ],
+    },
+    "bookmark-organizer": {
+      sections: [
+        {
+          paragraphs: [
+            "收藏夾用久了，幾乎只會變長。打不開的連結混在還能打開的書籤裡，不一條條點過去，就不知道哪些已經 404、哪些網域沒了。想按主題收一收，又得自己建資料夾，再一條條拖進去。",
+            "書籤整理先做兩件具體的事：把確認打不開的找出來，以及在你點頭之前，不動已經放好的書籤。",
+          ],
+        },
+        {
+          title: "一、先分清打不開，和說不準",
+          paragraphs: [
+            "檢查連結時，只有確認失效的才會進刪除列表，比如 404、410，或者網域已經解析不了。逾時、要登入、憑證錯誤、伺服器暫時出錯，這些結果單獨放著，預設不選中。刪之前會再問一次，資料夾會留著。這次改動記在本地，可以從歷史裡撤回。",
+          ],
+        },
+        {
+          title: "二、分組是一份方案，不是自動改寫",
+          paragraphs: [
+            "智慧分組需要激活，也要用你自己的模型。開始前會說明：發送的是書籤標題，以及去掉查詢參數和雜湊之後的網址。模型按種類寫出資料夾名，你可以改名、把不想動的書籤移出去，確認後才移動。已經在子資料夾裡的書籤，預設不會被打亂。",
+          ],
+        },
+        {
+          title: "三、平時從新標籤頁就能找到",
+          paragraphs: [
+            "整理頁不注入網頁，也沒有快捷鍵。打開新標籤頁可以直接搜索並打開收藏；要看統計、合併重複、匯入匯出，再進「管理書籤」。匯入會在書籤列下新建一個資料夾，不改你現有的書籤。",
           ],
         },
       ],
@@ -907,6 +972,16 @@ export const zhTW: Messages = {
     ],
   },
   changelogEntries: [
+    {
+      version: "3.3.0",
+      date: "2026-12-11",
+      items: [
+        "新增免費工具「書籤整理」：檢查打不開的連結，確認後刪除失效書籤，並查看收藏統計",
+        "新標籤頁可以搜索並打開收藏夾",
+        "支援合併重複網址，以及匯入、匯出書籤",
+        "書籤整理中的智慧分組需要激活，確認方案後才會移動書籤",
+      ],
+    },
     {
       version: "3.2.3",
       date: "2026-12-01",

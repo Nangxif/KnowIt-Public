@@ -44,6 +44,13 @@ export const catalogApps: CatalogApp[] = [
     icon: createElement(AppIcon, { id: "element-inspector" }),
   },
   {
+    id: "bookmark-organizer",
+    category: "efficiency",
+    color: APP_ICON_COLORS["bookmark-organizer"],
+    badge: "free",
+    icon: createElement(AppIcon, { id: "bookmark-organizer" }),
+  },
+  {
     id: "page-export",
     category: "efficiency",
     color: APP_ICON_COLORS["page-export"],

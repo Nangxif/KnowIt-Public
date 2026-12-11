@@ -24,6 +24,7 @@ export type AppId =
   | "media-downloader"
   | "ad-cleaner"
   | "element-inspector"
+  | "bookmark-organizer"
   | "page-export"
   | "content-summary"
   | "selection-translate"
@@ -130,6 +131,17 @@ export type ShowcaseMockMessages = {
     backgroundValue: string;
     modeInspect: string;
     modeEyedropper: string;
+  };
+  bookmarkOrganizer: {
+    title: string;
+    tools: string;
+    searchPlaceholder: string;
+    metrics: readonly { value: string; label: string }[];
+    yearsHeading: string;
+    duplicatesHeading: string;
+    duplicateUrl: string;
+    copies: readonly { title: string; path: string }[];
+    merge: string;
   };
 };
 
@@ -240,6 +252,10 @@ export type Messages = {
   toolFactByok: string;
   toolFactPriceFree: string;
   toolFactPricePremium: string;
+  /** Replaces the generic free/paid line on a tool's doc page. */
+  toolFactPriceOverride: Partial<Record<AppId, string>>;
+  /** Extra facts shown after the price line. */
+  toolFactExtras: Partial<Record<AppId, readonly string[]>>;
   toolFactFaqLink: string;
   footerResourcesTitle: string;
   localeLabel: string;

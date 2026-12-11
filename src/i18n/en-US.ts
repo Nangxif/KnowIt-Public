@@ -18,12 +18,12 @@ export const enUS: Messages = {
     {
       question: "How do the AI tools work?",
       answer:
-        "Content summary, selection translation, word lookup, and smart writing use your own API key. DeepSeek, OpenAI, Gemini, Moonshot (Kimi), Alibaba DashScope, and SiliconFlow are supported.",
+        "Content summary, selection translation, word lookup, smart writing, and smart grouping inside Bookmark Organizer use your own API key. DeepSeek, OpenAI, Gemini, Moonshot (Kimi), Alibaba DashScope, and SiliconFlow are supported.",
     },
     {
       question: "What is free, and what is paid?",
       answer:
-        "Text search, the media downloader, ad cleaner, and element inspector are free. Page export, content summary, selection translation, word lookup, and smart writing are part of the lifetime license at ¥6.66.",
+        "Text search, the media downloader, ad cleaner, element inspector, and bookmark organizer are free. Smart grouping inside Bookmark Organizer needs activation. Page export, content summary, selection translation, word lookup, and smart writing are part of the lifetime license at ¥6.66.",
     },
     {
       question: "Which browsers can I install it on?",
@@ -64,6 +64,7 @@ export const enUS: Messages = {
     "media-downloader": "Download page images and videos",
     "ad-cleaner": "Hide webpage ads Chrome extension",
     "element-inspector": "Inspect elements and pick colors",
+    "bookmark-organizer": "Clean dead bookmarks in Chrome",
     "page-export": "Export a webpage to Markdown",
     "content-summary": "AI webpage summary Chrome extension",
     "selection-translate": "Selection translation Chrome extension",
@@ -79,6 +80,8 @@ export const enUS: Messages = {
       "Hide ads and promo overlays on the page you are reading, with auto-clean and undo. KnowIt ad cleaning is free on Chrome and Edge.",
     "element-inspector":
       "Inspect an element and pick any color on the page. The KnowIt inspector is free and installs on Chrome and Edge.",
+    "bookmark-organizer":
+      "Check which bookmarks still open, delete the dead ones after you confirm, and review stats, duplicates, import, and export. Bookmark Organizer is free on Chrome and Edge. Smart grouping needs activation.",
     "page-export":
       "Turn the article on a page into editable Markdown. KnowIt page export runs on Chrome and Edge, and the content stays on your device.",
     "content-summary":
@@ -95,6 +98,7 @@ export const enUS: Messages = {
     "media-downloader": "download images from page,download videos,Chrome extension",
     "ad-cleaner": "hide webpage ads,ad blocker extension,Chrome",
     "element-inspector": "color picker,inspect element,Chrome extension",
+    "bookmark-organizer": "bookmark organizer,dead bookmarks,clean bookmarks,Chrome extension",
     "page-export": "export webpage to Markdown,article export,Chrome extension",
     "content-summary": "AI webpage summary,summarize page,Chrome extension",
     "selection-translate": "selection translation,translate selected text,Chrome extension",
@@ -109,6 +113,15 @@ export const enUS: Messages = {
     "This tool calls a model with your own API key. KnowIt does not provide a model account.",
   toolFactPriceFree: "Free once the extension is installed.",
   toolFactPricePremium: "Lifetime license, ¥6.66.",
+  toolFactPriceOverride: {
+    "bookmark-organizer":
+      "Checking links, deleting dead bookmarks, stats, merging, and import or export are free. Smart grouping needs the lifetime license.",
+  },
+  toolFactExtras: {
+    "bookmark-organizer": [
+      "Smart grouping sends bookmark titles, and URLs with the query string and hash removed, to your own model. Checking links does not send bookmarks to KnowIt.",
+    ],
+  },
   toolFactFaqLink: "Read the full FAQ",
   footerResourcesTitle: "Resources",
   localeLabel: "EN",
@@ -239,6 +252,7 @@ export const enUS: Messages = {
     "media-downloader": "Media Downloader",
     "ad-cleaner": "Ad Cleaner",
     "element-inspector": "Element Inspector",
+    "bookmark-organizer": "Bookmark Organizer",
     "page-export": "Page Export",
     "content-summary": "Content Summary",
     "selection-translate": "Selection Translate",
@@ -254,6 +268,8 @@ export const enUS: Messages = {
       "Hide ads and promotional overlays on the current page. Auto-cleans on load, or right-click to clean, with undo.",
     "element-inspector":
       "Click a page element to view a Figma-like properties panel, and pick any on-screen pixel with the eyedropper.",
+    "bookmark-organizer":
+      "Check which bookmarks still open and delete the dead ones. Smart grouping inside requires activation.",
     "page-export": "Clean up page body content and export an editable Markdown copy.",
     "content-summary":
       "Summarize a full page or selection with AI and extract key points quickly.",
@@ -275,6 +291,8 @@ export const enUS: Messages = {
       "Ads and promo overlays hide automatically—or right-click to clean, then undo anytime.",
     "element-inspector":
       "Right-click “Inspect page elements” or press Alt+Shift+C, hover for properties, then pick a color from the toolbar.",
+    "bookmark-organizer":
+      "The organizer opens on collection size, unfiled bookmarks, and duplicates. Search to open one.",
     "page-export":
       "Right-click “Generate Markdown” to preview and export a clean copy.",
     "content-summary":
@@ -369,18 +387,38 @@ export const enUS: Messages = {
       modeInspect: "Inspect",
       modeEyedropper: "Eyedropper",
     },
+    bookmarkOrganizer: {
+      title: "Bookmark Organizer",
+      tools: "Tools",
+      searchPlaceholder: "Search bookmarks…",
+      metrics: [
+        { value: "128", label: "Bookmarks" },
+        { value: "23", label: "Unfiled" },
+        { value: "4", label: "Duplicate URLs" },
+        { value: "2", label: "Empty folders" },
+      ],
+      yearsHeading: "Year saved",
+      duplicatesHeading: "Duplicate URLs",
+      duplicateUrl: "docs.example.com/guide",
+      copies: [
+        { title: "Guide", path: "Bookmarks bar" },
+        { title: "Guide", path: "Other bookmarks" },
+      ],
+      merge: "Merge",
+    },
   },
   pricingTitle: "Free vs Lifetime",
   pricingSubtitle: "Start with free tools, then unlock every premium tool with a one-time purchase.",
   freePlan: "Free",
   freePrice: "¥ 0",
-  freeDescription: "Text Search, Media Downloader, Ad Cleaner, and Element Inspector.",
+  freeDescription: "Text Search, Media Downloader, Ad Cleaner, Element Inspector, and Bookmark Organizer.",
   lifetimePlan: "Lifetime",
   lifetimePrice: "¥ 6.66",
   lifetimeDescription:
     "One-time purchase that unlocks all premium tools. Future premium tools stay included—no subscription.",
   pricingFeatures: [
     "Page Export, Content Summary, Selection Translate, Word Inspector, Smart Writing & Polishing",
+    "Smart grouping inside Bookmark Organizer",
     "Plus future premium tools",
     "After payment, activate in the extension with your email and Afdian order number",
   ],
@@ -564,6 +602,34 @@ export const enUS: Messages = {
         {
           paragraphs: [
             "It's early, so it isn't especially powerful yet, and some things won't be detected accurately. But the direction is clear: a small tool a designer can pick up and use straight away, that feels good in the hand, and that keeps getting better.",
+          ],
+        },
+      ],
+    },
+    "bookmark-organizer": {
+      sections: [
+        {
+          paragraphs: [
+            "A bookmark folder mostly only grows. Dead links sit next to ones that still open, and the only way to tell them apart is to click through them. Sorting by topic means making folders yourself and dragging bookmarks in one by one.",
+            "Bookmark Organizer starts with two concrete jobs: find the links that are confirmed dead, and leave bookmarks that are already filed alone until you say otherwise.",
+          ],
+        },
+        {
+          title: "1. Separate “won’t open” from “can’t tell”",
+          paragraphs: [
+            "Only links that are confirmed dead go on the delete list — a 404, a 410, or a domain that no longer resolves. Timeouts, sign-in walls, certificate errors, and temporary server failures stay in a separate list and are not selected. Deleting asks again, and folders stay. The change is stored locally, so you can undo it from history.",
+          ],
+        },
+        {
+          title: "2. Grouping is a plan, not an automatic rewrite",
+          paragraphs: [
+            "Smart grouping needs activation and your own model. Before it runs, it says what will be sent: bookmark titles, and URLs with the query string and hash removed. The model names folders by the kind of links inside. You can rename a folder or take a bookmark back out, and nothing moves until you confirm. Bookmarks that already sit in a folder are left where they are.",
+          ],
+        },
+        {
+          title: "3. Day to day, start from a new tab",
+          paragraphs: [
+            "The organizer does not inject into web pages, and it has no shortcut. A new tab can search and open bookmarks directly. Stats, merging duplicates, and import or export live under Manage bookmarks. An import creates a new folder on the bookmarks bar and leaves existing bookmarks as they are.",
           ],
         },
       ],
@@ -922,6 +988,16 @@ export const enUS: Messages = {
     ],
   },
   changelogEntries: [
+    {
+      version: "3.3.0",
+      date: "2026-12-11",
+      items: [
+        "Added the free Bookmark Organizer: check links that no longer open, delete confirmed dead bookmarks, and review collection stats",
+        "New tabs can search and open bookmarks",
+        "Merge duplicate URLs, and import or export bookmarks",
+        "Smart grouping inside Bookmark Organizer needs activation, and bookmarks move only after you confirm the plan",
+      ],
+    },
     {
       version: "3.2.3",
       date: "2026-12-01",
